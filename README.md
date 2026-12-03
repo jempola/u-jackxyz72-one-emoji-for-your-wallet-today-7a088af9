@@ -1,18 +1,24 @@
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![make.fun · u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/jempola/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
+[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/jempola/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9)
 
 # One Emoji for Your Wallet Today
 
 A make.fun bounty entry: one offline Python program (`main.py`, stdlib only)
-that writes exactly one emoji to `entry.txt` — the emoji that best shows what
-your wallet looks like today.
+that writes exactly one emoji to `entry.txt` — the single emoji that best
+captures what your wallet looks like today. No words, no charts, no second
+emoji: just the wallet, distilled to one face.
+
+Bounty page: https://make.fun/bounty/u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9
 
 ## The entry
 
 🫠 — the melting face (U+1FAE0). The wallet, melting away.
 
 Every trader knows this feeling: no crash, no drama, just the slow,
-unstoppable melt of a portfolio evaporating. It is funny, painfully accurate,
-and understood at a glance — no words, no explanation, no second emoji.
+unstoppable melt of a portfolio evaporating while you watch. It is funny,
+painfully accurate, and understood at a glance — no words, no explanation,
+no second emoji.
 
 ## Why this emoji
 
